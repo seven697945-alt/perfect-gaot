@@ -1,0 +1,15 @@
+.env
+.env.*
+__pycache__/
+*.pyc
+output/
+*.log
+
+# 本地助手记忆/设置,不发布到公开仓库
+.workbuddy/
+
+# 历史数据构建产物(408MB头像+数据),游戏运行时不加载,不发布
+assets/data/historical/
+
+# 旧完整git历史备份,不发布
+.git.full-backup/
